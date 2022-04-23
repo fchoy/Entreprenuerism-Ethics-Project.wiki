@@ -54,14 +54,15 @@ TAB-IO
 * Sell 25000 TAB-IOs by end of year 3
 
 ### How to Measure Success for our Company?
-* Our success will be measured by how well we accomplish our milestones above. Which will be determined by how quickly we launch the websites and manufacture the TAB-IOs, and if we are able to successfully sell our first 500 products. For profits, we will determine success based on how much we can recover from the manufacturing, and shipping costs.
+* Our success will be measured by how well we accomplish our milestones above. Which will be determined by how quickly we launch the websites and manufacture the TAB-IOs, and if we are able to successfully deliver our first 500 products. In addition, we would be aiming for at least 70% of the product to be made from recycled materials in our first iteration. We will also consider it to be a success to us if we can detect a noticeable increase in communications and network traffic after our initial rollout. For profits, we will determine success based on how much we can recover from the manufacturing, and shipping costs.
 
 ### How will we differentiate ourselves from other companies in the field?
-* Instead of only selling and shipping products, we will also hire trained workers that will go to the places that we sell to and provide classes on how to use them. 
+* We will provide replacement parts to both consumers as well as businesses who wish to aid others in repairing their own devices.  There will be an emphasis on making every component easy to exchange and fix, making us more consumer focused than our competitors.
+* We will also dispatch trained professionals to places that we sell to, at no cost to the consumer, in order to teach our consumers on how to use our tablets.
 * Our products will also use recycled materials, which will keep costs low for consumers while providing maximum performance. 
 
 ### Case Study / Closest Competitor
-* Our closest competitor will be Samsung as they are also making tablets that have 5g capabilities.
+* Our closest competitor will be the Framework products as they are also creating modular tablets and laptops.
 * From this case study, we learned that in order to maximize the startup’s success we need to create a product that functions well, and is easy to use. We also learned that marketing and successful pitches to potential investors is important as funding is one of the most important things to have when creating and manufacturing an original product from scratch.
 
 ### Slogan
