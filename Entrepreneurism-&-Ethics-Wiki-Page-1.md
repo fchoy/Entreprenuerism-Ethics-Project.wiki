@@ -13,10 +13,13 @@ TAB-IO
 * Our intention and purpose is to connect remote areas of the world to the rest of the world with our reliable and affordable tablets. We all believe in basic human rights and we all have our basic human needs to succeed in an ever changing and advancing world, it is becoming clearer that access to the internet and the right to repair is becoming one of those basic human needs and rights. While we connect the world, we are constantly finding ways to reduce our waste and carbon emissions, researching better and alternative ways of sustainability and fighting for the right to repair our products and greater technology.
 
 ## External Opportunities 
-* Collaboration with Microsoft for OS
+* Collaborations with microsoft/apple for OS
+* * https://support.microsoft.com/contactus
+* * https://www.apple.com/business/partners/
 * Collaboration with Starlink to provide internet access to remote areas
-* Collaboration with big and small phone carriers
-* Collaboration with hire out someone for hardware design
+* * https://support.starlink.com/
+* Collaboration with big and small phone carriers (T-mobile, sprint, verizon, etc…)
+* Collaboration with a hardware company for hardware design
 * Collaboration with humanitarian and educational non-profit organizations to learn about our target audience and ways to improve our impact in the social and emotional learning aspects of those communities
 ## Team Biographies
 * Felix Choy - founder, Chief Technology Officer, qualifications: Computer Science degree, over 10+ years experience designing and implementing electrical components and system architectures, built first computer at 2 years old, Felix is is charge of making sure our tablets are the best in class given our sustainability efforts
