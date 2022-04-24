@@ -25,7 +25,7 @@ TAB-IO
 ## Team Biographies
 * Felix Choy - founder, Chief Technology Officer, qualifications: Computer Science degree, over 10+ years experience designing and implementing electrical components and system architectures, built first computer at 2 years old, Felix is is charge of making sure our tablets are the best in class given our sustainability efforts
 
-* Bryce Schooling - founder, Chief Executive Officer, qualifications: Computer Science degree with a double major in Political Science, was ASB and Student Senate president in High School and College, successfully ran a campaign for a republican senator in a blue state, can you believe that?
+* Bryce Schooling - founder, Chief Executive Officer, qualifications: Computer Science degree with a double major in Business Administration.  Spent the early days of their career managing companies with disruptive products.
 
 * Jose Carranza - founder, Chief Marketing Officer, qualifications: Computer Science degree with a double major in business administration, experience marketing disruptive technology products, successfully sold gum/nft to toothless elderly (peak capitalism)
 
