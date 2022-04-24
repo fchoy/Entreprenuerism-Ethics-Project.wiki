@@ -13,7 +13,7 @@
 **Our fears**
 * While we firmly stand by our core values, we understand that many still do not.  One of out intentions with this product is to show by example that the way we as a people approach tech products needs to change.  More of the major tech producers need to step up and allow the right to repair, and they need to start shifting towards materials that are reusable. Our fear is that we may be too small to make this change.  That our project, successful or not, will not make a splash large enough to convince many of the larger players to make these changes.  While we strive to lead by example, we fear no one may be watching.
 ## Summary
-**Our 3 Tenants**
+**Our 3 Tenets**
 * Connect the world
 * Right to Repair
 * Renewable infrastructure
