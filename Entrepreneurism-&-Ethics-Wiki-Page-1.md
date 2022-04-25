@@ -54,7 +54,7 @@ TAB-IO
 
 5. Generate at least 25% in profits 
 * Increase production at least 3x by year 3
-* Reduce production costs while retaining quality
+* Reduce production costs while retaining quality and recyclability
 * Sell 25000 TAB-IOs by end of year 3
 
 ### How to Measure Success for our Company?
